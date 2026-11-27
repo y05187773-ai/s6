@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>スライド</title>
+<style>
+html,body{height:100%;margin:0;background:#2F4A6D;font-family:"Hiragino Sans",sans-serif;color:#fff}
+form{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+input{font-size:22px;padding:12px 16px;border-radius:10px;border:none;width:min(80vw,360px)}
+button{font-size:20px;padding:12px 30px;border-radius:10px;border:none;background:#FFE58A;color:#222;font-weight:700}
+label{font-size:16px} #msg{min-height:1.4em;color:#FFE58A}
+</style></head><body>
+<form id="f" hidden>
+  <div style="font-size:22px">パスワード</div>
+  <input id="p" type="password" autocomplete="current-password">
+  <label><input id="r" type="checkbox" checked style="width:auto"> この iPad で覚える</label>
+  <button>開く</button><div id="msg"></div>
+</form>
+<script id="d" type="application/json">{"s": "MKlAZ47jdN7qPjdPRib1zg==", "i": "y5C8PAFNrrctj9MK", "c": "5cjWExqzUVOWPgNmQa/kEiiZb1hRUYZh8iYekz7iZHDL8Dj0coo03P2n+XQBC6F26y5TkRuajKioJw10ZStbBCThzcoBqvzAhnWt9YH/d9amEqETp38Se5oYAifl+TI42LY3nXRMQCkz7Ox4ZgCIXF8McdJ1FixkSmS2TsQrfp4nWf5/Qfi8aZHbu3Lrec4PIReiSdz7RB+4OJuCEo6kup9lMOFVDtGb/49HGh/yEe7uVC67fu9cLvppHoFUegrURwe8eiDMcafDT0wuBwtav2SyEcBkQJXe3SDjlS32fe9rvfwV9pxMjHm/nGM4wzAv9e7n5aGYaGqYZgEdoD7ottoV1lhaRJrNvFO1IyzrcmPkjbL2XO9aGV8ayKuCmzIZykF18fv05X0i/vb2StklUcOVA2dcIxDHG0d6w/QE9DnSUvcdqTepkeC+DtdQUZKw6y2u+Hvg0tJRTfoeVTaXtayAIxmdw5uq5cHc613PFj0RtQzVL2xQH/YPHcXAeXiqYWdsB6CfbwNE8jqAlyJF/d7rI7dyzzJPOy4/ORTKY2ISpV0oP/GfKldFvTEVvcsaikH5Ncj6rI8bORyBFfBErFRK6RYi3NZ+65m6uuMplkgXwZUNTBYIbT1x3+LpTEtALAHghB5F4wFfGsN29Hn3NERXgNkKNaf4yBoDjeQYoAnSOu9gyRQMs5HRvX2L6PreS6yXxky8RkmakuKvaoYx0wgx/suAdn9YHmABkhPe9LKiy7pW3Chg6SHIlpJfF7OcBfJ1H6sMsECoU/0XxADuh9+5oCFv7qMdMkD9//sajjerPLKRtNl4FEdmi+zy/bmJtsMA6JzQ3SJuT/eQ68d7acXINWJtX0ChDIi6XUrfGfo2kVbEeVUezHBtgIDx52dR4X8Dc441XqacPC2wn8zjieb05w4iGNiDdwwOaMZaoT8et960xY+p93SztZc0tt3j7VKhJkCZ+igPHH/YsuHFbz+O0d1Kss3f1pYbtKZ8OQo/LYCCATn4Fn7x5a6OIu580pMnRp++ktySVrGTuVNW/BqancnjmIQ0gcCCG4mZTc1V/dAKcCeF83qCnw3rkY6K/01dSxt4hxzHt1wKACCnuZjEEA3pV1IurpZ+WL2AGvJ2Htg+o/ITEiVa+7T42YrVUKdARHdT+jXnVVxFgJ9fOTMqcNhkLQa7Q1rLkF/r+2ukYo/46uwYxgbUT3YDlWpnz0z1nXrhbyc0RKaFH9t04mUZQUIfWVyTfSwM+5hV5h33HRD2XD3XxBklqF77LPqtIX3yYkEkQlM0ScJNSMnaL9ZRJ6U6QovTcy8AzKPuaQk+vKpWSZ+UOtc/kSRxDdiV36N6D6ys3cfH5048UT2q6lcCmG0pnjtEpVHNdFlbnevQ3x5rwmfju0hXZOtrOPRyvz+ZX/ILg8rhaIiGapL8ql4Erc5Gz44sk+AEjYSbGVfxEVyRIEQF64zv56R/sT0ML7OU7EzE4eHXMtDGHtZu5HdmVJgtMYj7dulDclMR5dj9p0iVBv/bZ/5sTkwoNzp2IHBzETq4+SxVUlbvj9mBxrqyb2wtdYNu35/bYxSB8d7m3oxETFe4uG7zhdwP8sBKhgt2ifLkOFbCfRtXJNo8ibyqhzOQj9Zd/xu6TbYuPAASxnwvZcAkTAbshTWhdcoq6u5d7kUnVQTQSlZCs5Uho0xC91Vws9+nKhVFF5nOCLCH5lk96DJUByBXqigN9NtFw1TGoeipYVN74pKHiq9GGE25/FJlpSzTYFjzwJKBBL18aCXqEbp5blPsCMG0jSc3RsgxS7ZbvZ0s/yqoGYBnY0Ilg+pzbwUGwYt81KIvxMSRQ8E0DDHOzalJ+vLZvbn1BlhyZ5iV8OCxl0nQPvpfwDsiTPikt0MvzRen/tcpOd6ncmijQn+7vhvwOJcfmENkycASNnTur7jv/1TujXpvoqnxvj/xtuxMp0KH2mA=", "n": 600000}</script>
+<script>
+const D=JSON.parse(document.getElementById('d').textContent);
+const u8=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const K='社会6-iPad版-鍵';
+async function derive(pw){
+  const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveBits']);
+  return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:u8(D.s),iterations:D.n},base,256));
+}
+async function open_(raw){
+  const k=await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+  const pt=await crypto.subtle.decrypt({name:'AES-GCM',iv:u8(D.i)},k,u8(D.c));
+  const h=new TextDecoder().decode(pt);
+  document.open(); document.write(h); document.close();
+}
+(async()=>{
+  try{ const saved=JSON.parse(localStorage.getItem(K)||'null');
+    if(saved && saved.s===D.s){ await open_(u8(saved.k)); return; } }catch(e){}
+  const f=document.getElementById('f'); f.hidden=false; document.getElementById('p').focus();
+  f.onsubmit=async e=>{ e.preventDefault(); const msg=document.getElementById('msg'); msg.textContent='開いています…';
+    try{ const raw=await derive(document.getElementById('p').value);
+      if(document.getElementById('r').checked) localStorage.setItem(K,JSON.stringify({s:D.s,k:btoa(String.fromCharCode(...raw))}));
+      await open_(raw);
+    }catch(err){ msg.textContent='パスワードがちがいます'; } };
+})();
+</script></body></html>
